@@ -17,6 +17,25 @@ I do not operate any merchant-of-record service or handle customer card informat
 - Security vulnerability remediation
 - Test coverage improvements and code review
 
+## Recent public work
+
+### OSS tooling
+
+- **[gh-pr-trust-scan](https://github.com/taiman724/gh-pr-trust-scan)** — a CLI that scans a GitHub repository for AI-PR rejection signals (trust-gate workflows, AI-ban policies, rejection labels) before you fork. Python 3.10+, MIT-licensed, CI on push and pull requests.
+
+### Writing
+
+- **[Pre-fork due diligence for OSS contributors](https://dev.to/taiman724/pre-fork-due-diligence-for-oss-contributors-3e9o)** — first article in the *AI-assisted OSS contribution* series on dev.to. Walks through the rejection-vector landscape and introduces `gh-pr-trust-scan`.
+
+### Upstream contributions in flight
+
+- ONNX: [PR #7948](https://github.com/onnx/onnx/pull/7948) — fix prefix-collision in `_tar_members_filter` path containment check; aligns with CPython `tarfile.data_filter` (PEP 706) safety pattern.
+- Smaller contributions across multiple repositories in good-first-issue / typo / docs / small-fix territory; visible in the [contribution graph](https://github.com/taiman724).
+
+## Approach
+
+All work is performed with AI assistance (Claude Sonnet 4.6 via Claude Code). AI disclosure is included in every PR body, every published article, and every public tool README. Code is reviewed and tested locally before submission. Pre-fork due diligence is dogfooded against my own scanner.
+
 ## Bounty Platforms
 
 I take on contracted work through the following platforms:
@@ -33,4 +52,4 @@ I take on contracted work through the following platforms:
 
 ---
 
-*This profile serves as the business page for my freelance software development activity. For business inquiries, please reach out via GitHub.*
+*This profile serves as the business page for my freelance software development activity. For business inquiries, please reach out via GitHub. Profile content maintained with AI assistance (Claude Sonnet 4.6 via Claude Code).*
