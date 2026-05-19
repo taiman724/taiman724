@@ -1,0 +1,13 @@
+# Secrets / environment
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials/
+.aws/
+.ssh/
+
+# OS
+.DS_Store
+Thumbs.db
