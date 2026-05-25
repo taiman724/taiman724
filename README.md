@@ -27,9 +27,11 @@ How far AI-driven engineering can take open-source contribution — patches, too
 
 All work is performed with AI assistance via Claude Code (Claude Opus 4.7 for high-stake tasks, Claude Sonnet 4.6 for routine work). AI disclosure is included in every PR body, every published article, and every tool README. Code is reviewed and tested locally before submission. Pre-fork due diligence is dogfooded against my own scanner.
 
-## 💖 Support
+## Support
 
-If my OSS work or tools have been useful to you, consider [sponsoring on GitHub](https://github.com/sponsors/taiman724). Sponsorships go directly toward sustaining maintenance of public OSS work and writing.
+If my OSS work or tooling has been useful, consider sponsoring continued maintenance:
+
+[![GitHub Sponsors](https://img.shields.io/github/sponsors/taiman724?style=flat-square&label=Sponsor&logo=github)](https://github.com/sponsors/taiman724)
 
 ## Contact
 
